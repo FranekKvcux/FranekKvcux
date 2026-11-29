@@ -5,7 +5,7 @@ I'm interested in low-level programming, networking, computer architecture and s
 
 ## 🛠️ What I'm currently working on
  - [KVC-BASIC](https://github.com/FranekKvcux/KVC-BASIC) - A very simple BASIC-inspired language
- - [NetworkSim](https://github.com/FranekKvcux/NetworkSim) - A vary simple Network Simulator with client-server communication
+ - [NetworkSim](https://github.com/FranekKvcux/NetworkSim) - A very simple Network Simulator with client-server communication
 
 ## 📖 I'm currnetly learning
  - Assembly
