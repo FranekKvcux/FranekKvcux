@@ -3,9 +3,10 @@
 I'm Franek, I'm from Poland and I'm 13 years old programmer.
 I'm interested in low-level programming, networking, computer architecture and software development.
 
-## 🛠️ What I'm currently working on
- - [KVC-BASIC](https://github.com/FranekKvcux/KVC-BASIC) - A very simple BASIC-inspired language
+## 🛠️ My favourites projects
+ - [KVC-BASIC](https://github.com/FranekKvcux/KVC-BASIC) - A very simple assembly-inspired language
  - [NetworkSim](https://github.com/FranekKvcux/NetworkSim) - A very simple Network Simulator with client-server communication
+ - [KruszewskiRemontuje](https://github.com/FranekKvcux/KruszewskiRemontuje) - A very simple renovation company website
 
 ## 📖 I'm currnetly learning
  - Assembly
