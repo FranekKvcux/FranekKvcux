@@ -13,4 +13,4 @@ I'm interested in low-level programming, networking, computer architecture and s
  - Frontend dev
  - Computer Networking
 
-**Fun Fuct:** I love electronics and experimenting with computer systems.
+**Fun Fact:** I love electronics and experimenting with computer systems.
