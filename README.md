@@ -4,6 +4,7 @@ I'm Franek, I'm from Poland and I'm 13 years old programmer.
 I'm interested in low-level programming, networking, computer architecture and software development.
 
 ## 🛠️ My favourites projects
+ - [VSS](https://github.com/FranekKvcux/VSS) - Very Simple System
  - [KVC-BASIC](https://github.com/FranekKvcux/KVC-BASIC) - A very simple assembly-inspired language
  - [NetworkSim](https://github.com/FranekKvcux/NetworkSim) - A very simple Network Simulator with client-server communication
  - [KruszewskiRemontuje](https://github.com/FranekKvcux/KruszewskiRemontuje) - A very simple renovation company website
